@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310">
+<rect width="680" height="310" fill="#f3f1ff" rx="19"/>
+<g font-family="Arial,sans-serif" fill="#232143" font-weight="600">
+<text x="28" y="48" font-size="31" fill="#232143">One turn in Streamlit</text>
+<text x="495" y="46" font-size="20" fill="#5f43b6">APP LOGIC</text>
+<path d="M28 76H316Q330 76 330 90V148Q330 162 316 162H72L44 181V162H28Z" fill="#5f43b6"/>
+<text x="46" y="110" font-size="23" fill="#fff">No key entered</text>
+<text x="46" y="142" font-size="21" fill="#fff">Show the setup hint</text>
+<path d="M363 126H638Q652 126 652 140V212H633V232L603 212H363Q349 212 349 198V140Q349 126 363 126" fill="#fff"/>
+<text x="367" y="159" font-size="23" fill="#5f43b6">Key + new prompt</text>
+<text x="367" y="192" font-size="21" fill="#232143">Send session history</text>
+<text x="30" y="274" font-size="22" fill="#5f43b6">OpenAI API</text>
+<text x="184" y="274" font-size="23" fill="#232143">→   Stream reply   →   Save in session</text>
+</g>
+</svg>
